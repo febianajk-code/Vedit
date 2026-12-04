@@ -3,3 +3,6 @@ __pycache__/
 .DS_Store
 node_modules/
 remake/screens/
+buckshot-android/.gradle/
+buckshot-android/app/build/
+buckshot-android/.idea/
