@@ -33,3 +33,11 @@ jobs:
         with:
           name: SverFile-APK
           path: SverFile-v1.0.apk
+
+      - name: Build Buckshot Clone debug APK
+        run: gradle -p buckshot-android assembleDebug --no-daemon
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BuckshotClone-APK
+          path: buckshot-android/app/build/outputs/apk/debug/app-debug.apk
